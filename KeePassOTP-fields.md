@@ -1,0 +1,31 @@
+All data required to calculate an OTP is stored in up to two fields.
+
+## otp
+This field contains all required standard information to calculate an OTP.  
+OTP data is stored in the otpauth format which is described here: [OTPAUTH key uri ](https://github.com/google/google-authenticator/wiki/Key-Uri-Format)
+
+The entire field will always be stored in an encrypted way.  
+It will not be decrypted to calculate an OTP.  
+It will only be decrypted to show it to you in the OTP setup form.
+
+Example 1: `otpauth://totp?secret=abcdabcd`  
+Example 2: `otpauth://totp/?secret=abcdabcd&algorithm=SHA1&digits=6&period=30`  
+Example 2: `otpauth://totp/?secret=abcdabcd&algorithm=SHA1&digits=8&period=15`  
+The first two examples will result in exactly the same OTP being calculated wheras the 3rd example will calculate an OTP with 8 digits that will change every 15 seconds.
+
+You can use KeePassOTP to configure all of the available parameters.  
+In most of the cases the defaults suggested by KeePassOTP will be just fine.  
+Advanced settings are hidden by default as they are not required in app. 99.9% of all cases.  
+If you were explicitly advised to change the default settings, simply display them.  
+
+<img src="https://github.com/Rookiestyle/KeePassOTP/blob/master/images/KeePassOTP%20-%20setup%20advanced.png" alt="Setup" />
+
+
+## KeePassOTP.TimeCorrection  
+This field is optional and only required in rare cases.  
+In case of HOTP it is not required at all.  
+
+If TOTP is used and there is a huge difference between your computer and the site you want to logon, you can compensate this by providing a specific URL here.
+You can also provide `OWNURL`to always use the URL currently maintained in the entry itself.
+
+KeePassOTP will then query the site's date, compare it with your local time and accomodate for any difference to ensure that the calculated OTP is accepted.
