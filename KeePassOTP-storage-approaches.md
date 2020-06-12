@@ -26,7 +26,7 @@ Con:
 
 # OTP storage in a separate database  
 If you set up OTP, all required information is stored in up to two string fields in a new entry in a separate database - the OTP-DB.  
-Wiki page [KeePassOTP fields] describes these fields more in detail.
+Wiki page [KeePassOTP fields](KeePassOTP-fields) describes these fields more in detail.
 
 In addition, these entries will contain the main entries' UUID to be able to match the entries in the two databases.  
 The UUID uniquely identifies an entry and is the ideal way to match corresponding entries while other attributes like title or username might change or be ambiguous.  
@@ -35,20 +35,20 @@ The UUID uniquely identifies an entry and is the ideal way to match correspondin
 This OTP-DB is stored in the main database' CustomData entry:  
 - Field name: KeePassOTP.DB
 - Format: standard KeePass database
-- Masterkey: All options that are available for the main database can be used: password, keyfile, windows user account, key prover plugins
+- Masterkey: All options that are available for the main database can be used: password, keyfile, windows user account, key provider plugins
 - Database settings: Can be changed anytime: Encryption algorithm, key transformations, ...
 
 When the main database is opened and the OTP-DB needs to be accessed  
 - An empty database object is created in memory (it will never be safed to disk)
 - The OTP-DB's masterkey is requested from the user
 - The built-in sync functionality is used to synchronize the stored database (KeePassOTP.DB) with the empty database
-- Synchronizing relies on the masterkey being identical
+- Synchronizing relies on the masterkeys being identical
 - As the database object is empty, synchronizing will simply copy all entries from the attachment into the database object
 
 During a synchronization of the main database  
 - The OTP-DB is unlocked if required (see above)
 - The built-in sync functionality is used to synchronize the stored database (KeePassOTP.DB) with the OTP-DB stored in the synchronized database
-- Synchronizing relies on the masterkey being identical
+- Synchronizing relies on the masterkeys being identical
 
 As soon as the main database is locked/closed, the OTP-DB is closed as well.
 
