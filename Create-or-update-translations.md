@@ -3,7 +3,7 @@
 * Save as KeePassOTP.\<language identifier\>.language.xml - example: KeePassOTP.de.language.xml
 * Translate relevant texts (optional: Remove texts that don't require translation)
 * Change value of *TranslationVersion* to 1: `<TranslationVersion>1</TranslationVersion>`
-* Add a line to *version.info* `KeePassOTP!<language identifier>:1` - example: `KeePass!de:1`
+* Add a line to *version.info* `KeePassOTP!<language identifier>:1` - example: `KeePassOTP!de:1`
 * Create a pull request
 
 # Update translation
