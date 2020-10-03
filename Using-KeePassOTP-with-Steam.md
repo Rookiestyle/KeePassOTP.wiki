@@ -11,7 +11,7 @@ The below instructions describe how to obtain the seed using a temporary install
 
 1. Install [Steam Desktop Authenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator) and **[follow their instructions slowly](https://github.com/Jessecar96/SteamDesktopAuthenticator#detailed-setup-instructions)**.
     - Note: it's important that you save the recovery code shown during setup, in case things go awry.  Do not lose this code!
-    - Note: Do **not** define an encryption key during setup of Steam Desktop Authenticator. You won't be able to read the required files in step 4 othrrwise
+    - Note: Do **not** define an encryption key during setup of Steam Desktop Authenticator. You won't be able to read the required files in step 4 otherwise
 2. Once Steam Desktop Authenticator is set up and working, keep it running.
 3. Navigate to the `maFiles` directory within the program directory itself.
 4. Open the file `maFiles\STEAM_ACCOUNT_ID.maFile` in Notepad.exe or a text editor of your choice. `STEAM_ACCOUNT_ID` is your 17-digit [Steam ID number](https://steamidfinder.com/).  The file you've opened is just a [JSON](https://en.wikipedia.org/wiki/JSON) file.
