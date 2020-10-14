@@ -28,3 +28,15 @@ Select the target entry in your KeePass database and set up OTP data as usual.
 
 Either insert the entire `otpauth-migration://offline?data=` string into the text field or drag&drop the previously saved picture of the QR code.  
 The data will be converted into the standard [otpauth](https://github.com/google/google-authenticator/wiki/Key-Uri-Format) format and you're finally done.
+
+
+# Example
+<img src="https://github.com/Rookiestyle/KeePassOTP/blob/master/images/GoogleAuthImport_test.png" alt="Setup" height="50%" />  
+
+This image is the QR coded version of following string: `otpauth-migration://offline?data=CkMKFD3GyqSCSm0oh2eyMx4gtDFmy4XZEhxBQ01FIENvOmpvaG4uZG9lQGV4YW1wbGUuY29tGgdBQ01FIENvIAEoATACCjUKCkhlbGxvId6tvu8SGEV4YW1wbGU6YWxpY2VAZ29vZ2xlLmNvbRoHRXhhbXBsZSABKAEwAhABGAEgACjn4Pv4Ag%3D%3D`
+
+This represents two OTP sets
+1. `otpauth://totp/ACME%20Co:john.doe@example.com?secret=HXDMVJECJJWSRB3HWIZR4IFUGFTMXBOZ&issuer=ACME+Co`
+2. `otpauth://totp/Example:alice@google.com?secret=JBSWY3DPEHPK3PXP&issuer=Example`
+
+KeePassOTP will let you decide which entry to use
