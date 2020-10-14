@@ -4,7 +4,7 @@ Importing these data into KeePassOTP is a bit cumbersome due to that
 
 ## 1 - Export data
 In Google Authenticator, use the app's menu to migrate your accounts.  
-The app let's you select multiple accounts, for the import into KeePassOTP to work it is required to select exactly one account.  
+The app let's you select multiple accounts, starting with version v0.18 KeePassOTP let's you pick one of the identified accounts.
 
 Google Authenticator will display a QR code which is intended to be used by Google Authenticator on a 2nd device but can be handled by KeePassOTP as well.
 
