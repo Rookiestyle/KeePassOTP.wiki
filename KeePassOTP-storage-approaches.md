@@ -5,10 +5,7 @@ If stored within a separate database, this database
 - can be unlocked upon first access
 -  will **always** be unlocked during synchronisation of the main database to avoid data loss
 
-These settings are database-specific and are stored the main database' CustomData as fields 
-- KeePassOTP.UseDBForPTPSeeds
-- KeePassOTP.PreloadOTP
-
+These settings are database-specific.  
 You can switch between those two modes anytime.
 
 # OTP storage within the respective entry  
@@ -77,4 +74,6 @@ This allows synchronization of the OTP database as part of the main database - K
 Obviously the OTP database should have a different masterkey than the main database. This is **not** enforced by KeePassOTP.
 
 Main database entries are known to have OTP defined if the entrie's plugin data (tab: Properties) contain a field `KeePassOTP.DB` with value `true`.
-The mapped entry in the OTP database is identified by comparing the main database's entry's UUID with string field `Entry UUID` in the OTP database entries.
+The mapped entry in the OTP database is identified by comparing the main database's entry's UUID with string field `Entry UUID` in the OTP database entries.  
+
+In addition to these fields, entry specific data is stored as well, cf. [KeePassOTP fields](../KeePassOTP-fields)
