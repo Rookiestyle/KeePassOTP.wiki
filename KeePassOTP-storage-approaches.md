@@ -63,18 +63,18 @@ Con:
 - Exporting the database will not export OTP data as well, this needs to be done manually by using the easily accessible options
 - Ports like KeePass2Android canot be used to calculate OTP as they are not aware of this 2nd database
 
-## Technical details
+# Technical details
 
-The OTP database is stored in the main database's custom data
+Following data is stored in the main database's custom data.  
 |Field|Value|
 |---|---|
-|KeePassOTP.DB|encrypted KeePass database as base64-encoded string|
+|KeePassOTP.DB|encrypted KeePass database as base64-encoded string (only if KeePassOTP.UseDBForPTPSeeds = true)|
 |KeePassOTP.UseDBForPTPSeeds|true \| false - use OTP database or use *otp* string within the entry in the main database|
 |KeePassOTP.PreloadOTP|true \| false - Unlock OTP database when main database is unlocked
 |KeePassOTP.KeySources|key sources used to build the masterkey, serialized KeePass.App.Configuration.AceKeyAssoc
 
 This allows synchronization of the OTP database as part of the main database - KeePassOTP takes care of that.  
-Obviously the OTP database should have a a different masterkey than the main database.
+Obviously the OTP database should have a different masterkey than the main database. This is **not** enforced by KeePassOTP.
 
 Main database entries are known to have OTP defined if the entrie's plugin data (tab: Properties) contain a field `KeePassOTP.DB` with value `true`.
 The mapped entry in the OTP database is identified by comparing the main database's entry's UUID with string field `Entry UUID` in the OTP database entries.
