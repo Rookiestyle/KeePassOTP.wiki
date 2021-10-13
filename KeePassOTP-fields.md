@@ -1,7 +1,8 @@
-All data required to calculate an OTP is stored in up to two fields.
+This page lists all data that KeePassOTP stores.  
+Dependant on the [storage approach](../KeePassOTP-storage-approaches) this fields are either stored within the respective entry or in an additional database which is embedded in the main database.
 
 ## otp
-This field contains all required standard information to calculate an OTP.  
+This field contains all required standard information to calculate an OTP and is stored as protected string.  
 OTP data is stored in the otpauth format which is described here: [OTPAUTH key uri ](https://github.com/google/google-authenticator/wiki/Key-Uri-Format)
 
 The entire field will always be stored in an encrypted way.  
@@ -23,6 +24,7 @@ If you were explicitly advised to change the default settings, simply display th
 
 ## KeePassOTP.TimeCorrection  
 This field is optional and only required in rare cases.  
+It is stored in the *plugin data* area - entry tab: Properties  
 In case of HOTP it is not required at all.  
 
 If TOTP is used and there is a huge difference between your computer and the site you want to logon, you can compensate this by providing a specific URL here.
