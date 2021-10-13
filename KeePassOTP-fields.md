@@ -35,7 +35,7 @@ KeePassOTP will then query the site's date, compare it with your local time and 
 ## KeePassOTP.DB  
 This field is only required if OTP data is stored in a separate database, cf. [storage approach](../KeePassOTP-storage-approaches)  
 It is stored in the *plugin data* area - entry tab: Properties  
-A value of *true* indicates that OTP data is defined for the respective entry. Absence of this field or any other values indicates that no OTP data is defined.  
+A value of *true* indicates that OTP data is defined for the respective entry. Absence of this field or any other value indicate that no OTP data is defined.  
 
 It only exists if both criteria are fulfilled:  
 * Storage approach [OTP storage in a separate database](../KeePassOTP-storage-approaches#otp-storage-within-the-respective-entry) is active
