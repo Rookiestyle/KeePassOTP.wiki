@@ -1,4 +1,4 @@
-This page lists all data that KeePassOTP stores.  
+This page lists all data that KeePassOTP stores related to a specific entry.  
 Dependant on the [storage approach](../KeePassOTP-storage-approaches) this fields are either stored within the respective entry or in an additional database which is embedded in the main database.
 
 ## otp
@@ -31,3 +31,18 @@ If TOTP is used and there is a huge difference between your computer and the sit
 You can also provide `OWNURL`to always use the URL currently maintained in the entry itself.
 
 KeePassOTP will then query the site's date, compare it with your local time and accomodate for any difference to ensure that the calculated OTP is accepted.
+
+## KeePassOTP.DB  
+This field is only required if OTP data is stored in a separate database, cf. [storage approach](../KeePassOTP-storage-approaches)  
+It is stored in the *plugin data* area - entry tab: Properties  
+A value of *true* indicates that OTP data is defined for the respective entry. Absence of this field or any other values indicates that no OTP data is defined.  
+
+It only exists if both criteria are fulfilled:  
+* Storage approach [OTP storage in a separate database](../KeePassOTP-storage-approaches#otp-storage-within-the-respective-entry) is active
+* OTP data for the respective entry is defined
+
+## Entry UUID  
+This field only exists in the OTP database, it never exists in the main database.  
+
+It is only listed for sake of completeness.
+KeePassOTP relies on this field to link OTP data to their respective entries as it contains the respective main database's entry's UUID in hex format - `PwUuid.ToHexString`
