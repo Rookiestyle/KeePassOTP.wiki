@@ -32,6 +32,14 @@ You can also provide `OWNURL`to always use the URL currently maintained in the e
 
 KeePassOTP will then query the site's date, compare it with your local time and accomodate for any difference to ensure that the calculated OTP is accepted.
 
+## KeePassOTP.RecoveryCodes  
+This field is optional.  
+It is stored in the *plugin data* area - entry tab: Properties  
+
+You may use it to store recovery codes to regain entry into your account.  
+Usually recovery codes can be used one-time each to authenticate and are intended for occasions when the users lose access to their OTP devices.  
+KeePassOTP offers to save these codes. It does not any kind of handling them. It is up to you to keep them accurate, e. g. remove used recovery codes.
+
 ## KeePassOTP.DB  
 This field is only required if OTP data is stored in a separate database, cf. [storage approach](../KeePassOTP-storage-approaches)  
 It is stored in the *plugin data* area - entry tab: Properties  
