@@ -1,5 +1,5 @@
 This page lists all data that KeePassOTP stores related to a specific entry.  
-Dependant on the [storage approach](../KeePassOTP-storage-approaches) this fields are either stored within the respective entry or in an additional database which is embedded in the main database.
+Dependant on the [storage approach](KeePassOTP-storage-approaches) this fields are either stored within the respective entry or in an additional database which is embedded in the main database.
 
 ## otp
 This field contains all required standard information to calculate an OTP and is stored as protected string.  
@@ -41,12 +41,12 @@ Usually recovery codes can be used one-time each to authenticate and are intende
 KeePassOTP offers to save these codes. It does not any kind of handling them. It is up to you to keep them accurate, e. g. remove used recovery codes.
 
 ## KeePassOTP.DB  
-This field is only required if OTP data is stored in a separate database, cf. [storage approach](../KeePassOTP-storage-approaches)  
+This field is only required if OTP data is stored in a separate database, cf. [storage approach](KeePassOTP-storage-approaches)  
 It is stored in the *plugin data* area - entry tab: Properties  
 A value of *true* indicates that OTP data is defined for the respective entry. Absence of this field or any other value indicate that no OTP data is defined.  
 
 It only exists if both criteria are fulfilled:  
-* Storage approach [OTP storage in a separate database](../KeePassOTP-storage-approaches#otp-storage-within-the-respective-entry) is active
+* Storage approach [OTP storage in a separate database](KeePassOTP-storage-approaches#otp-storage-within-the-respective-entry) is active
 * OTP data for the respective entry is defined
 
 ## Entry UUID  
