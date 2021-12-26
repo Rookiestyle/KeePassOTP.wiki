@@ -76,4 +76,4 @@ Obviously the OTP database should have a different masterkey than the main datab
 Main database entries are known to have OTP defined if the entrie's plugin data (tab: Properties) contain a field `KeePassOTP.DB` with value `true`.
 The mapped entry in the OTP database is identified by comparing the main database's entry's UUID with string field `Entry UUID` in the OTP database entries.  
 
-In addition to these fields, entry specific data is stored as well, cf. [KeePassOTP fields](../KeePassOTP-fields)
+In addition to these fields, entry specific data is stored as well, cf. [KeePassOTP fields](KeePassOTP-fields)
