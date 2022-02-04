@@ -23,6 +23,8 @@ If required, send this text to the device with KeePass and KeePassOTP installed.
 You can try [scrcpy](https://github.com/Genymobile/scrcpy) if you're using an Android phone.  
 This tool will help you mirroring your Android phone's screen to your computer and you can save the QR code as image there.
 
+Starting with Android 12, scrcpy can no longer mirror GoogleAuthenticator.
+
 ## 3 - Add data to KeePassOTP
 Select the target entry in your KeePass database and set up OTP data as usual.
 
