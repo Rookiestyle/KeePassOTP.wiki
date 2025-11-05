@@ -28,7 +28,7 @@ Starting with Android 12, scrcpy can no longer mirror GoogleAuthenticator.
 ## 3 - Add data to KeePassOTP
 Select the target entry in your KeePass database and set up OTP data as usual.
 
-Either insert the entire `otpauth-migration://offline?data=` string into the text field or drag&drop the previously saved picture of the QR code.  
+Either insert the entire `otpauth-migration://offline?data=` string into the text field or drag&drop the previously saved picture of the QR code. If you want to use drag&drop, please reduce the file size - files with multiple MB size will not work reliably.
 The data will be converted into the standard [otpauth](https://github.com/google/google-authenticator/wiki/Key-Uri-Format) format and you're finally done.
 
 
